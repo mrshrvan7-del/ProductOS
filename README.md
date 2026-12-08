@@ -1,3 +1,5 @@
+> **Portfolio write-up:** [saravanashrutheesh.me/project/productos](https://saravanashrutheesh.me/project/productos/) · Built by [Saravana Shrutheesh M](https://saravanashrutheesh.me/)
+
 # 🧠 ProductOS
 ### *The AI-Powered Organizational Intelligence & SOP Operating System*
 
